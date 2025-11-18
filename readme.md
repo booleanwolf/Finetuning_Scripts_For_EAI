@@ -38,7 +38,9 @@ You can also install everything at once:
 # Activate your virtual environment first, then run:
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
 pip install unsloth transformers==4.56.2 trl==0.22.2 sentencepiece protobuf "datasets>=3.4.1,<4.0.0" "huggingface_hub>=0.34.0" accelerate peft bitsandbytes triton xformers unsloth_zoo cut_cross_entropy hf_transfer
+
 ```
+or use the requirement.txt file. (Recommended)
 
 ```bash
 pip install -r requirement.txt
@@ -130,4 +132,5 @@ set HF_HUB_ENABLE_HF_TRANSFER=1
 # Windows (PowerShell)
 $env:HF_HUB_ENABLE_HF_TRANSFER=1
 ```
+
 
